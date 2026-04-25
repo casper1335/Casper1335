@@ -1,0 +1,57 @@
+{
+  "name": "marketingskills",
+  "owner": {
+    "name": "Corey Haines",
+    "url": "https://corey.co"
+  },
+  "metadata": {
+    "description": "Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, and growth",
+    "version": "1.0.0",
+    "repository": "https://github.com/coreyhaines31/marketingskills"
+  },
+  "plugins": [
+    {
+      "name": "marketing-skills",
+      "description": "34 marketing skills for technical marketers and founders: ASO, CRO, copywriting, cold email, SEO, AI SEO, paid ads, ad creative, churn prevention, pricing strategy, referral programs, revenue operations, sales enablement, customer research, site architecture, and more",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ab-testing",
+        "./skills/ad-creative",
+        "./skills/ai-seo",
+        "./skills/analytics",
+        "./skills/aso-audit",
+        "./skills/churn-prevention",
+        "./skills/cold-email",
+        "./skills/community-marketing",
+        "./skills/competitors",
+        "./skills/content-strategy",
+        "./skills/copy-editing",
+        "./skills/copywriting",
+        "./skills/customer-research",
+        "./skills/cro",
+        "./skills/emails",
+        "./skills/free-tools",
+        "./skills/launch",
+        "./skills/lead-magnets",
+        "./skills/marketing-ideas",
+        "./skills/marketing-psychology",
+        "./skills/onboarding",
+        "./skills/paid-ads",
+        "./skills/paywalls",
+        "./skills/popups",
+        "./skills/pricing",
+        "./skills/product-marketing",
+        "./skills/programmatic-seo",
+        "./skills/referrals",
+        "./skills/revops",
+        "./skills/sales-enablement",
+        "./skills/schema",
+        "./skills/seo-audit",
+        "./skills/signup",
+        "./skills/site-architecture",
+        "./skills/social"
+      ]
+    }
+  ]
+}
